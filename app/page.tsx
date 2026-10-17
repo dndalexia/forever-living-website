@@ -92,7 +92,7 @@ export default function Home() {
     },
     {
       name: "Forever Marine Collagen",
-      price: "KSh 2,600",
+      price: "KSh 15,500",
       image: "/images/Forever-Marine-Collagen.jpg",
       available: true,
     },
