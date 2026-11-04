@@ -25,6 +25,7 @@ export default function Home() {
       price: "KSh 2,374",
       image: "/images/aloe-vera-gelly.jpg",
       description: "Aloe Vera Gelly is a soothing gel that helps to moisturize and protect the skin.",
+      available: true,
     },
     {
       name: "Aloe Propolis Creme",
@@ -239,13 +240,13 @@ export default function Home() {
       available: true,
     },
 
-    {
-      name: "New Forever Kids",
-      price: "KSh 2,415",
-      image: "/images/Forever Kids.jpg",
-      description: "New Forever Kids is a natural supplement that supports immune system function and overall health for children.",
-      available: true,
-    },
+    // {
+    //   name: "New Forever Kids",
+    //   price: "KSh 2,415",
+    //   image: "/images/Forever Kids.jpg",
+    //   description: "New Forever Kids is a natural supplement that supports immune system function and overall health for children.",
+    //   available: true,
+    // },
 
     {
       name: "Forever Immublend",
