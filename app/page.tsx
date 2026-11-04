@@ -10,30 +10,34 @@ export default function Home() {
       name: "Forever Aloe Vera Gel",
       price: "KSh 4,145",
       image: "/images/aloe-vera-gel.jpg.png",
+      description: "Aloe Vera Gel is a natural product that supports digestive health and overall wellness.",
       available: true,
     },
     {
       name: "Forever Arctic Sea",
       price: "KSh 4,829",
       image: "/images/Forever-arctic-sea.jpg",
+      description: "Arctic Sea is a natural supplement that supports immune system function and overall health.",
       available: true,
     },
     {
       name: "Aloe Vera Gelly",
       price: "KSh 2,374",
       image: "/images/aloe-vera-gelly.jpg",
-      available: true,
+      description: "Aloe Vera Gelly is a soothing gel that helps to moisturize and protect the skin.",
     },
     {
       name: "Aloe Propolis Creme",
       price: "KSh 3,100",
       image: "/images/aloe-propolis-creme.jpg",
+      description: "Aloe Propolis Creme is a natural cream that helps to soothe and protect the skin.",
       available: true,
     },
     {
       name: "Forever Multi-Maca",
       price: "KSh 4,308",
       image: "/images/Forever-multi-maca.jpg",
+      description: "Forever Multi-Maca is a natural supplement that supports energy levels and overall health.",
       available: true,
     },
     // {
@@ -46,96 +50,112 @@ export default function Home() {
       name: "Aloe Berry Nectar",
       price: "KSh 4,145",
       image: "/images/aloe-berry-nectar.jpg",
+      description: "Aloe Berry Nectar is a delicious and nutritious drink that supports immune system function and overall health.",
       available: true,
     },
     {
       name: "Forever Aloe Lips",
       price: "KSh 564",
       image: "/images/aloe-lips.jpg",
+      description: "Forever Aloe Lips is a natural lip care product that helps to moisturize and protect the lips.",
       available: true,
     },
     {
       name: "Forever Bee Pollen",
       price: "KSh 2,415",
       image: "/images/Forever-bee-pollen.jpg",
+      description: "Forever Bee Pollen is a natural supplement that supports energy levels and overall health.",
       available: true,
     },
     {
       name: "Forever Bright Toothgel",
       price: "KSh 1,372",
       image: "/images/Forever-bright-toothgel.jpg",
+      description: "Forever Bright Toothgel is a natural tooth care product that helps to whiten and protect the teeth.",
       available: true,
     },
     {
       name: "Forever Absorbent-C",
       price: "KSh 2,778",
       image: "/images/Forever-absorbent-C.jpg",
+      description: "Forever Absorbent-C is a natural supplement that supports immune system function and overall health.",
       available: true,
     },
     {
       name: "Forever ARGI+",
       price: "KSh 12,195",
       image: "/images/Forever-ARGI+.jpg",
+      description: "Forever ARGI+ is a natural supplement that supports cardiovascular health and overall wellness.",
       available: true,
     },
     {
       name: "Forever Infinite Anti-Aging Skin Care Kit",
       price: "KSh 27,284",
       image: "/images/Forever Infinite Anti-Aging Skin Care Kit.jpg",
+      description: "Forever Infinite Anti-Aging Skin Care Kit is a complete skin care system that helps to reduce the appearance of fine lines and wrinkles.",
       available: true,
     },
     {
       name: "Forever Active Pro B",
       price: "KSh 5,917",
       image: "/images/Forever-active-pro-b.jpg",
+      description: "Forever Active Pro B is a natural supplement that supports digestive health and overall wellness.",
       available: true,
     },
     {
       name: "Forever Marine Collagen",
       price: "KSh 15,500",
       image: "/images/Forever-Marine-Collagen.jpg",
+      description: "Forever Marine Collagen is a natural supplement that supports skin health and overall wellness.",
       available: true,
     },
     {
       name: "Aloe Liquid Soap",
       price: "KSh 3,016",
       image: "/images/Aloe-liquid-soap.jpg",
+      description: "Aloe Liquid Soap is a natural soap that helps to cleanse and moisturize the skin.",
       available: true,
     },
     {
       name: "C9 Pack",
       price: "KSh 19,401",
       image: "/images/Forever-C9.jpg",
+      description: "C9 Pack is a natural supplement that supports immune system function and overall health.",
       available: true,
     },
     {
       name: "Forever Aloe Ever Shield Deodorant",
       price: "KSh 1,283",
       image: "/images/Forever-aloe-ever-shield.jpg",
+      description: "Forever Aloe Ever Shield Deodorant is a natural deodorant that helps to keep you feeling fresh and confident.",
       available: true,
     },
     {
       name: "Forever Fields of Greens",
       price: "KSh 2,092",
       image: "/images/Forever-fields-of-green.jpg",
+      description: "Forever Fields of Greens is a natural supplement that supports digestive health and overall wellness.",
       available: true,
     },
     {
       name: "Aloe Avocado Face & Body Soap",
       price: "KSh 1,087",
       image: "/images/Aloe-avocado.jpg",
+      description: "Aloe Avocado Face & Body Soap is a natural soap that helps to cleanse and moisturize the skin.",
       available: true,
     },
     {
       name: "FIT15 Pack",
       price: "KSh 23,826",
       image: "/images/F15.jpg",
+      description: "FIT15 Pack is a natural supplement that supports immune system function and overall health.",
       available: true,
     },
     {
       name: "Aloe Moisturizing Lotion",
       price: "KSh 2,374",
       image: "/images/Aloe-moisturizing-lotion.jpg",
+      description: "Aloe Moisturizing Lotion is a natural lotion that helps to moisturize and protect the skin.",
       available: true,
     },
 
@@ -143,6 +163,7 @@ export default function Home() {
       name: "Vital5 Pack",
       price: "KSh 40,722",
       image: "/images/Vital5.jpg",
+      description: "Vital5 Pack is a natural supplement that supports immune system function and overall health.",
       available: true,
     },
 
@@ -150,6 +171,7 @@ export default function Home() {
       name: "Forever Freedom",
       price: "KSh 6,054",
       image: "/images/Forever Freedom.jpg",
+      description: "Forever Freedom is a natural supplement that supports immune system function and overall health.",
       available: true,
     },
 
@@ -157,6 +179,7 @@ export default function Home() {
       name: "Forever Royal Jelly",
       price: "KSh 5,232",
       image: "/images/Royal jelly.jpg",
+      description: "Forever Royal Jelly is a natural supplement that supports immune system function and overall health.",
       available: true,
     },
 
@@ -164,6 +187,7 @@ export default function Home() {
       name: "Forever Nature Min",
       price: "KSh 2,899",
       image: "/images/Nature Min.jpg",
+      description: "Forever Nature Min is a natural supplement that supports immune system function and overall health.",
       available: true,
     },
 
@@ -171,6 +195,7 @@ export default function Home() {
       name: "Forever Garlic Thyme",
       price: "KSh 2,817",
       image: "/images/Garlic Thyme.jpg",
+      description: "Forever Garlic Thyme is a natural supplement that supports immune system function and overall health.",
       available: true,
     },
 
@@ -178,6 +203,7 @@ export default function Home() {
       name: "Forever Garcinia Plus",
       price: "KSh 4,911",
       image: "/images/Garcinia Plus.jpg",
+      description: "Forever Garcinia Plus is a natural supplement that supports weight management and overall health.",
       available: true,
     },
 
@@ -185,6 +211,7 @@ export default function Home() {
       name: "Forever Lycium Plus",
       price: "KSh 4,911",
       image: "/images/Lycium Plus.jpg",
+      description: "Forever Lycium Plus is a natural supplement that supports eye health and overall wellness.",
       available: true,
     },
 
@@ -192,6 +219,7 @@ export default function Home() {
       name: "Forever B12 Plus",
       price: "KSh 2,494",
       image: "/images/B12 Plus.jpg",
+      description: "Forever B12 Plus is a natural supplement that supports energy levels and overall health.",
       available: true,
     },
 
@@ -199,6 +227,7 @@ export default function Home() {
       name: "Forever Calcium",
       price: "KSh 3,945",
       image: "/images/Calcium.jpg",
+      description: "Forever Calcium is a natural supplement that supports bone health and overall wellness.",
       available: true,
     },
 
@@ -206,6 +235,7 @@ export default function Home() {
       name: "Forever Lean",
       price: "KSh 6,723",
       image: "/images/Lean.jpg",
+      description: "Forever Lean is a natural supplement that supports weight management and overall health.",
       available: true,
     },
 
@@ -213,6 +243,7 @@ export default function Home() {
       name: "New Forever Kids",
       price: "KSh 2,415",
       image: "/images/Forever Kids.jpg",
+      description: "New Forever Kids is a natural supplement that supports immune system function and overall health for children.",
       available: true,
     },
 
@@ -220,6 +251,7 @@ export default function Home() {
       name: "Forever Immublend",
       price: "KSh 3,743",
       image: "/images/Immublend.jpg",
+      description: "Forever Immublend is a natural supplement that supports immune system function and overall health.",
       available: true,
     },
 
@@ -227,6 +259,7 @@ export default function Home() {
       name: "Vitolize For Men",
       price: "KSh 4,829",
       image: "/images/Men.jpg",
+      description: "Vitolize For Men is a natural supplement that supports male health and overall wellness.",
       available: true,
     },
 
@@ -234,6 +267,7 @@ export default function Home() {
       name: "Forever Therm",
       price: "KSh 4,589",
       image: "/images/Therm.jpg",
+      description: "Forever Therm is a natural supplement that supports metabolism and overall health.",
       available: true,
     },
 
@@ -241,6 +275,7 @@ export default function Home() {
       name: "Forever Lite Ultra Vanilla",
       price: "KSh 4,911",
       image: "/images/Vanilla.jpg",
+      description: "Forever Lite Ultra Vanilla is a natural supplement that supports weight management and overall health.",
       available: true,
     },
 
@@ -248,6 +283,7 @@ export default function Home() {
       name: "Forever Move",
       price: "KSh 10,045",
       image: "/images/Move.jpg",
+      description: "Forever Move is a natural supplement that supports joint health and overall wellness.",
       available: true,
     },
 
@@ -255,6 +291,7 @@ export default function Home() {
       name: "Forever Immune Gummy",
       price: "KSh 5,960",
       image: "/images/Gummy.jpg",
+      description: "Forever Immune Gummy is a natural supplement that supports immune system function and overall health.",
       available: true,
     },
 
@@ -262,6 +299,7 @@ export default function Home() {
       name: "Forever Ivision",
       price: "KSh 5,635",
       image: "/images/Ivision.jpg",
+      description: "Forever Ivision is a natural supplement that supports eye health and overall wellness.",
       available: true,
     },
 
@@ -269,6 +307,7 @@ export default function Home() {
       name: "Forever Absorbent-D",
       price: "KSh 2,297",
       image: "/images/Absorbent D.jpg",
+      description: "Forever Absorbent-D is a natural supplement that supports bone health and overall wellness.",
       available: true,
     },
 
@@ -276,6 +315,7 @@ export default function Home() {
       name: "Forever Aloe Heat Lotion",
       price: "KSh 2,374",
       image: "/images/Heat Lotion.jpg",
+      description: "Forever Aloe Heat Lotion is a natural product that provides relief from muscle tension and soreness.",
       available: true,
     },
 
@@ -283,6 +323,7 @@ export default function Home() {
       name: "Forever Aloe Scrub",
       price: "KSh 2,577",
       image: "/images/Scrub.jpg",
+      description: "Forever Aloe Scrub is a natural exfoliating product that helps to remove dead skin cells and promote healthy skin.",
       available: true,
     },
 
@@ -290,6 +331,7 @@ export default function Home() {
       name: "Infinite Hydrating Cleanser",
       price: "KSh 4,747",
       image: "/images/Cleanser.jpg",
+      description: "Infinite Hydrating Cleanser is a natural product that helps to cleanse and hydrate the skin.",
       available: true,
     },
 
@@ -297,6 +339,7 @@ export default function Home() {
       name: "Infinite Firming Serum",
       price: "KSh 7,565",
       image: "/images/Serum.jpg",
+      description: "Infinite Firming Serum is a natural product that helps to firm and tighten the skin.",
       available: true,
     },
 
@@ -304,6 +347,7 @@ export default function Home() {
       name: "Infinite Firming Complex",
       price: "KSh 7,548",
       image: "/images/Complex.jpg",
+      description: "Infinite Firming Complex is a natural product that helps to firm and tighten the skin.",
       available: true,
     },
 
@@ -311,6 +355,7 @@ export default function Home() {
       name: "Infinite Restoring Cream",
       price: "KSh 8,446",
       image: "/images/Restoring.jpg",
+      description: "Infinite Restoring Cream is a natural product that helps to restore and rejuvenate the skin.",
       available: true,
     },
 
